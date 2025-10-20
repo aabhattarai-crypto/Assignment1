@@ -1,0 +1,34 @@
+[
+  {
+    "direction": "in",
+    "type": "session",
+    "from": "alice",
+    "ciphertext": "GnlhUDXoEwpgvQnttSBGM+RFoWQ+sYz6bEoXKs1FWsTWq2l9HsDE7ShOc8PXD9PDktr5723+u+PenzZOvYPre3nX95E8ZxIuFwqoLfjOjsT12ZyHskUKtOEYAJNqF8TD2SsYEBY9IAWaD+zXqCJoD6FsZjTi1e4sOH+DJL82P+GO67yzzzyK0ch9+56KwnBmuCTLsF7PibOXIahtQOfprk7eeMfGr9kx0z0mAbccq/dxGwhSgfyTeivPzAnUSr9oXdcTFSl3oLnpKyTC85GD81bMrBQomzIjbFeA/0zPk81zkhvFE9D7SnP1VB+9kSzuL4qYcodnXI0Rxt2CLqzFZg==",
+    "plaintext": "81847544700a267d0326473577dc82eef438bc2b3d6436cb7ea98c90d4e96f96",
+    "timestamp": 1760981314.657601
+  },
+  {
+    "direction": "out",
+    "type": "session",
+    "to": "alice",
+    "ciphertext": "qiJexpcWfeE0EjRM2Wc6Ry78Zlfj330CVBS3Czjqt642WaTcXkUR3nAsKJj9BZNu5rFZpMIUEDKi7IQUG2QjbpdnGxbgScwJ6B0BXeN5huek9q6q8iepQMM2ub5EYf8266pA4xnN18Ccnz5a6Uin0rt4mFycFVDGFyfotAX3Nix8mrXBq0VEZgG0N/MfNmJgkyqPoYRBZbqMLV+SmmlKjiKBn9Vh6oOUzTkHbbK9LA7e3xlNoomcIfYp3DgpenFjjdtSTe/Ho5C5rSvLCytFbapAXvOVVPjjebiIE3uF42pvRzhGt/hu/BbZJOniuDOhBnJ5fvpVEVzR/n+chaJxMg==",
+    "plaintext": "38ee1df3d48ef1cf33f0d2b1d7b7d31e73f31ae107cf2056887263f0b12f307f",
+    "timestamp": 1760981325.400637
+  },
+  {
+    "direction": "out",
+    "type": "message",
+    "to": "alice",
+    "ciphertext": "661VE1HiQu4p9TvXXWuk9D8aHZIz+VO9zV3yLJYST94o/FSRC5dH",
+    "plaintext": "hello alice",
+    "timestamp": 1760981355.7032394
+  },
+  {
+    "direction": "in",
+    "type": "message",
+    "from": "alice",
+    "ciphertext": "tBeF8B48tDBo+yGyh1jIui133GcWTrGp7L+BoxtHgbJvq/SWVw==",
+    "plaintext": "hello bob",
+    "timestamp": 1760981363.9002528
+  }
+]
